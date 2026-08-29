@@ -1,0 +1,10 @@
+[Interface]
+PrivateKey = YNVokt/DxfVDv6SGUkpphTV9faoTYNIdWHRgcQIzllw=
+Address = 10.104.1.216/32
+DNS = 1.1.1.1, 8.8.8.8
+
+[Peer]
+PublicKey = 26kgTMAJsQmfCVu/2m6T+X1CCjl07EeBUHzBwulFPHo=
+Endpoint = 5.196.64.231:443
+AllowedIPs = 0.0.0.0/0, ::/0
+PersistentKeepalive = 25
